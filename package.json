@@ -1,0 +1,28 @@
+{
+  "name": "afd-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conversor local e estrito de AFD 595 para o layout 1510 conhecido",
+  "main": "dist/cli.js",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:golden": "vitest run --reporter=verbose tests/golden.test.ts",
+    "typecheck": "tsc --noEmit",
+    "convert": "tsx src/cli.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

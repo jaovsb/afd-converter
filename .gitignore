@@ -1,0 +1,14 @@
+node_modules/
+dist/
+input/
+output/
+fixtures/private/
+*.log
+.env
+.env.*
+*.[aA][fF][dD]
+[aA][fF][dD]*.[tT][xX][tT]
+*[-_.][aA][fF][dD]*.[tT][xX][tT]
+*_1510.[tT][xX][tT]
+*.report.json
+.test-work-*/
